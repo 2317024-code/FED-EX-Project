@@ -1,0 +1,85 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 234 56% 94%;
+    --foreground: 236 65% 15%;
+    --card: 0 0% 100%;
+    --card-foreground: 236 65% 15%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 236 65% 15%;
+    --primary: 236 65% 29%;
+    --primary-foreground: 234 56% 98%;
+    --secondary: 235 30% 88%;
+    --secondary-foreground: 236 65% 15%;
+    --muted: 235 30% 88%;
+    --muted-foreground: 236 20% 45%;
+    --accent: 174 45% 53%;
+    --accent-foreground: 236 65% 10%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 235 20% 80%;
+    --input: 235 20% 80%;
+    --ring: 236 65% 29%;
+    --radius: 0.5rem;
+    --chart-1: 236 65% 29%;
+    --chart-2: 174 45% 53%;
+    --chart-3: 236 30% 50%;
+    --chart-4: 174 30% 70%;
+    --chart-5: 236 45% 40%;
+    --sidebar-background: 236 65% 29%;
+    --sidebar-foreground: 234 56% 94%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 236 65% 35%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 236 65% 25%;
+    --sidebar-ring: 174 45% 53%;
+  }
+
+  .dark {
+    --background: 235 16% 15%;
+    --foreground: 234 56% 94%;
+    --card: 235 16% 18%;
+    --card-foreground: 234 56% 94%;
+    --popover: 235 16% 18%;
+    --popover-foreground: 234 56% 94%;
+    --primary: 234 56% 94%;
+    --primary-foreground: 236 65% 29%;
+    --secondary: 235 16% 25%;
+    --secondary-foreground: 234 56% 94%;
+    --muted: 235 16% 25%;
+    --muted-foreground: 234 20% 75%;
+    --accent: 174 45% 53%;
+    --accent-foreground: 235 16% 15%;
+    --destructive: 0 63% 31%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 235 16% 25%;
+    --input: 235 16% 25%;
+    --ring: 174 45% 53%;
+    --chart-1: 234 56% 94%;
+    --chart-2: 174 45% 53%;
+    --chart-3: 234 30% 70%;
+    --chart-4: 174 20% 80%;
+    --chart-5: 234 40% 60%;
+    --sidebar-background: 235 16% 18%;
+    --sidebar-foreground: 234 56% 94%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 235 16% 25%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 235 16% 25%;
+    --sidebar-ring: 174 45% 53%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
